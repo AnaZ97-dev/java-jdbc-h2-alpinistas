@@ -33,3 +33,41 @@ Proyecto de programación en Java que implementa el acceso a una base de datos r
 3. Ejecuta la clase `Aplicacion.java`.
 4. La aplicación creará automáticamente la base de datos `proyectobase.h2db` y las tablas si no existen.
 5. Sigue las instrucciones del menú para interactuar con la base de datos.
+
+--------------------------------------------------------------------------------------
+
+# Database Access with JDBC and H2 (Mountaineer Management)
+
+Java programming project that implements relational database access using **JDBC** and the **H2** database engine. The application allows managing peaks, mountaineers, and ascents through an interactive console menu.
+
+## 🛠️ Technologies and Tools
+*   **Language:** Java (JDK 11+)
+*   **Database:** H2 Database (v1.4.200)
+*   **Connectivity:** JDBC (Java Database Connectivity)
+*   **IDE:** Apache NetBeans
+
+## 🎯 Features and Applied Concepts
+
+1.  **Database Connection (JDBC):**
+    *   Loading the driver (`org.h2.Driver`).
+    *   Establishing a connection with `DriverManager.getConnection()`.
+    *   Using `try-with-resources` to ensure the connection closes properly.
+
+2.  **SQL Script Execution:**
+    *   Reading `.sql` files from project resources.
+    *   Executing table creation (`creaBD.sql`) and data seeding (`cargaBD.sql`) scripts with `Statement`.
+
+3.  **CRUD Operations:**
+    *   **Query (SELECT):** Display peaks, mountaineers, and ascents.
+    *   **Update (UPDATE):** Modify a mountaineer's nationality using `PreparedStatement`.
+    *   **Delete (DELETE):** Remove a mountaineer by ID using `PreparedStatement`.
+
+4.  **Interactive Menu:**
+    *   Use of the `ES` class (input/output utilities) to read menu options and keyboard input.
+
+## 🚀 How to Run the Project
+1. Open the project in Apache NetBeans.
+2. Make sure the `h2-1.4.200.jar` library is inside the project's `lib` folder.
+3. Run the `Aplicacion.java` class.
+4. The application will automatically create the `proyectobase.h2db` database and tables if they do not exist.
+5. Follow the menu instructions to interact with the database.
